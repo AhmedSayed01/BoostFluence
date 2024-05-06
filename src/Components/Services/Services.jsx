@@ -29,8 +29,8 @@ const Services = () => {
     };
   }, []);
   return (
-    <div className="Services">
-      <h1 className="text-6xl text-center mb-20 text-[var(--color-nav)] font-semibold">
+    <div id="Services" className="Services">
+      <h1 className="text-4xl sm:text-5xl md:text-6xl text-center mb-20 text-[var(--color-nav)] font-semibold">
         OUR SERVICES
       </h1>
       <div className="Cards-Container relative overflow-hidden mx-4">

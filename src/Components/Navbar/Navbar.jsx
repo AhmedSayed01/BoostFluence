@@ -64,7 +64,7 @@ function Navbar() {
         <a
           className="navv"
           onClick={() => setIsActive(!isActive)}
-          href="#services"
+          href="#Services"
         >
           Services
         </a>
