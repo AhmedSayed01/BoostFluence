@@ -11,7 +11,7 @@ function App() {
 
   return (
     <div className="App">
-      <div className="sticky top-0 z-10 shadow-md">
+      <div className="sticky top-0 z-10 shadow-md overflow-hidden">
         <Navbar />
       </div>
       <div>
