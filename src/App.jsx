@@ -7,11 +7,9 @@ import Services from "./Components/Services/Services";
 // import Dots from "./assets/dots.png";
 
 function App() {
-  const [count, setCount] = useState(0);
-
   return (
-    <div className="App">
-      <div className="sticky top-0 z-10 shadow-md overflow-hidden">
+    <div className="App overflow-x-hidden">
+      <div className="sticky top-0 z-10 shadow-md">
         <Navbar />
       </div>
       <div>
