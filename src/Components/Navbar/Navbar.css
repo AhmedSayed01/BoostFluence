@@ -218,11 +218,15 @@
     top: 130px;
     padding-top: 30px;
     padding-bottom: 30px;
-    transition: all 0.3s ease-in-out;
+    transition: all 0.1s ease-in-out;
   }
   .rightSide.rightSideOff {
-    right: -100%;
-    transform: translateX(-50%);
+    overflow-x: hidden;
+    right: 0%;
+    width: 0;
+    /* display: none; */
+    /* opacity: 0; */
+    /* transform: translateX(-50%); */
   }
   .rightSide.rightSideOn {
     right: 0;

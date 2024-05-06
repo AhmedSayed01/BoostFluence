@@ -8,8 +8,8 @@ import Services from "./Components/Services/Services";
 
 function App() {
   return (
-    <div className="App overflow-x-hidden">
-      <div className="sticky top-0 z-10 shadow-md">
+    <div className="App ">
+      <div className="top-0 z-10 sticky shadow-md">
         <Navbar />
       </div>
       <div>
