@@ -13,14 +13,14 @@ const Services = () => {
       //   circleImages.forEach((circleImage) => {
       //     circleImage.style.transform = ``;
       //   });
-      // const circleImage1 = document.querySelector(".circleImage1");
-      // circleImage1.style.transform = `translateX(calc(${scrollValue}px - 675px)) rotate(${scrollValue}deg)`;
-      // const circleImage2 = document.querySelector(".circleImage2");
-      // circleImage2.style.transform = `translateX(calc(${scrollValue}px - 675px))`;
-      // const circleImage3 = document.querySelector(".circleImage3");
-      // circleImage3.style.transform = `translateX(calc(${scrollValue}px - 675px)) rotate(${scrollValue}deg)`;
-      // const circleImage4 = document.querySelector(".circleImage4");
-      // circleImage4.style.transform = `translateX(calc(${scrollValue}px - 675px))`;
+      const circleImage1 = document.querySelector(".circleImage1");
+      circleImage1.style.transform = `translateX(calc(${scrollValue}px - 675px)) rotate(${scrollValue}deg)`;
+      const circleImage2 = document.querySelector(".circleImage2");
+      circleImage2.style.transform = `translateX(calc(${scrollValue}px - 675px))`;
+      const circleImage3 = document.querySelector(".circleImage3");
+      circleImage3.style.transform = `translateX(calc(${scrollValue}px - 675px)) rotate(${scrollValue}deg)`;
+      const circleImage4 = document.querySelector(".circleImage4");
+      circleImage4.style.transform = `translateX(calc(${scrollValue}px - 675px))`;
     };
     window.addEventListener("scroll", handleScroll);
 

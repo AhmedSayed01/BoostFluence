@@ -35,7 +35,7 @@ const Home = () => {
             />
           </h1>
         </div>
-        <div className="right-cubes opacity-5  md:opacity-30 lg:opacity-80 fixed overflow-hidden md:relative">
+        <div className="right-cubes opacity-5  md:opacity-30 lg:opacity-80 absolute left-[10%] right-[10%] overflow-hidden md:relative">
           <img src={Cube} className="right-cube w-60 ml-32" alt="cube1" />
           <img src={Cube} className="right-cube w-40 mt-[-50px]" alt="cube2" />
           <img
