@@ -1,0 +1,107 @@
+.bubble {
+  border-radius: 1px;
+  box-shadow: none;
+  height: 5px;
+  position: absolute;
+  width: 5px;
+  background: var(--color-nav);
+}
+
+.x1 {
+  -webkit-animation: animateBubble 15s linear infinite,
+    sideWays 2s ease-in-out infinite alternate;
+  animation: animateBubble 15s linear infinite,
+    sideWays 2s ease-in-out infinite alternate;
+  left: 6%;
+  top: 45%;
+}
+.x2 {
+  -webkit-animation: animateBubble 10s linear infinite,
+    sideWays 4s ease-in-out infinite alternate;
+  animation: animateBubble 10s linear infinite,
+    sideWays 4s ease-in-out infinite alternate;
+  left: 5%;
+  top: 80%;
+}
+.x3 {
+  -webkit-animation: animateBubble 18s linear infinite,
+    sideWays 2s ease-in-out infinite alternate;
+  animation: animateBubble 18s linear infinite,
+    sideWays 2s ease-in-out infinite alternate;
+  left: 10%;
+  top: 40%;
+}
+.x4 {
+  -webkit-animation: animateBubble 12s linear infinite,
+    sideWays 3s ease-in-out infinite alternate;
+  animation: animateBubble 12s linear infinite,
+    sideWays 3s ease-in-out infinite alternate;
+  left: 20%;
+  top: 0;
+}
+.x5 {
+  -webkit-animation: animateBubble 19s linear infinite,
+    sideWays 4s ease-in-out infinite alternate;
+  animation: animateBubble 19s linear infinite,
+    sideWays 4s ease-in-out infinite alternate;
+  left: 30%;
+  top: 50%;
+}
+.x6 {
+  -webkit-animation: animateBubble 11s linear infinite,
+    sideWays 2s ease-in-out infinite alternate;
+  animation: animateBubble 11s linear infinite,
+    sideWays 2s ease-in-out infinite alternate;
+  left: 50%;
+  top: 0;
+}
+.x7 {
+  -webkit-animation: animateBubble 10s linear infinite,
+    sideWays 2s ease-in-out infinite alternate;
+  animation: animateBubble 10s linear infinite,
+    sideWays 2s ease-in-out infinite alternate;
+  left: 65%;
+  top: 70%;
+}
+.x8 {
+  -webkit-animation: animateBubble 12s linear infinite,
+    sideWays 3s ease-in-out infinite alternate;
+  animation: animateBubble 12s linear infinite,
+    sideWays 3s ease-in-out infinite alternate;
+  left: 80%;
+  top: 10%;
+}
+.x9 {
+  -webkit-animation: animateBubble 19s linear infinite,
+    sideWays 4s ease-in-out infinite alternate;
+  animation: animateBubble 19s linear infinite,
+    sideWays 4s ease-in-out infinite alternate;
+  left: 90%;
+  top: 50%;
+}
+.x10 {
+  -webkit-animation: animateBubble 16s linear infinite,
+    sideWays 2s ease-in-out infinite alternate;
+  animation: animateBubble 16s linear infinite,
+    sideWays 2s ease-in-out infinite alternate;
+  left: 80%;
+  top: 80%;
+}
+
+@keyframes animateBubble {
+  0% {
+    margin-top: 30%;
+  }
+  100% {
+    margin-top: -30%;
+  }
+}
+
+@keyframes sideWays {
+  0% {
+    margin-left: 0;
+  }
+  100% {
+    margin-left: 25px;
+  }
+}

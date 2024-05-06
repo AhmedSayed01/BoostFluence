@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-nav: #dba156;
+  --color-sec: #1c1c1c;
+  --color-menu: rgb(50, 61, 69, 0.9);
+  /* --bs-body-bg: #151826; */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+body {
+  overflow-x: hidden;
+  background-color: var(--color-sec);
+  /* background-image: url("./assets/dots.png"); */
+  background-attachment: fixed;
+  background-size: 100%;
+  backdrop-filter: blur(4px);
+}
+
+/* width */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #3c3c3c;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: var(--color-nav);
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #836033;
+}

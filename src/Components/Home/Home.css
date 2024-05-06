@@ -1,0 +1,23 @@
+.right-cubes .right-cube:first-child {
+  animation: cube 4s ease-in-out infinite;
+  animation-delay: 800ms;
+}
+.right-cubes .right-cube:nth-child(2) {
+  animation: cube 4s ease-in-out infinite;
+}
+.right-cubes .right-cube:last-child {
+  animation: cube 4s ease-in-out infinite;
+  animation-delay: 400ms;
+}
+
+@keyframes cube {
+  0% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(0, 20px);
+  }
+  100% {
+    transform: translate(0, 0);
+  }
+}
