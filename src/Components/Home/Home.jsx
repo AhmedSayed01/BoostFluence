@@ -1,13 +1,12 @@
 import React from "react";
 import "./Home.css";
-import Bubbles from "../Bubbles/Bubbles";
+// import Bubbles from "../Bubbles/Bubbles";
 import Cube from "../../assets/cube2.png";
 import { Typewriter } from "react-simple-typewriter";
 
 const Home = () => {
   return (
     <div className="relative min-h-screen flex justify-center md:block">
-      <Bubbles />
       <div className="flex flex-col-reverse md:flex-row  justify-around items-center">
         <div className="flex flex-col justify-center text-center sm:text-start ">
           <h1 className="text-4xl lg:text-5xl text-white">Welcome to</h1>

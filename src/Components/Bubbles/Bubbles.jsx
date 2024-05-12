@@ -3,8 +3,8 @@ import "./Bubbles.css";
 
 const Bubbles = () => {
   return (
-    <div>
-      <div className="bubbles_wrap absolute left-0 top-0 w-full h-full z-1 overflow-hidden pointer-events-none">
+    <div className="sticky left-0 top-0 w-full   z-1  pointer-events-none">
+      <div className="bubbles_wrap absolute left-0 right-0 h-screen">
         <div className="bubble x1"></div>
         <div className="bubble x2"></div>
         <div className="bubble x3"></div>
