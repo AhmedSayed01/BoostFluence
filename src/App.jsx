@@ -2,17 +2,18 @@ import "./App.css";
 import Bubbles from "./Components/Bubbles/Bubbles";
 import Navbar from "./Components/Navbar/Navbar";
 import Home from "./Components/Home/Home";
-import Services from "./Components/Services/Services";
+// import Services from "./Components/Services/Services";
 import Clients from "./Components/Clients/Clients";
 import Us from "./Components/Us/Us";
 import MissionAndVision from "./Components/MissionAndVision/MissionAndVision";
+import Services2 from "./Components/Services2/Services2";
 // import Dots from "./assets/dots.png";
 
 function App() {
   return (
     <div className="App ">
       <Bubbles />
-      <div className="top-0 z-10 sticky shadow-md">
+      <div className="top-0 z-20 sticky shadow-md">
         <Navbar />
       </div>
       <div>
@@ -22,7 +23,7 @@ function App() {
         <Us />
       </div>
       <div>
-        <Services></Services>
+        <Services2 />
       </div>
       <div>
         <MissionAndVision />

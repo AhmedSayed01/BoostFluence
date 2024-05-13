@@ -1,18 +1,18 @@
 .clients-grid {
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  grid-template-rows: repeat(9, 1fr);
+  grid-template-columns: repeat(3, 1fr);
+  /* grid-template-rows: repeat(9, 1fr); */
   grid-column-gap: 0px;
   grid-row-gap: 0px;
 }
 
-.client1 {
+/* .client1 {
   grid-area: 1 / 1 / 6 / 5;
 }
 .client2 {
   grid-area: 6 / 3 / 10 / 5;
-}
-.client3 {
+} */
+/* .client3 {
   grid-area: 6 / 1 / 10 / 3;
 }
 .client4 {
@@ -20,13 +20,20 @@
 }
 .client5 {
   grid-area: 6 / 5 / 10 / 7;
-}
+} */
 
 .client {
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 400px;
+  height: 250px;
+  background-color: var(--color-nav);
+}
+.client img {
+  mix-blend-mode: luminosity;
+  width: 80%;
+  height: 80%;
+  object-fit: contain;
 }
 
 .client h1 {

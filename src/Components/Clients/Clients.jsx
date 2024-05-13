@@ -1,5 +1,8 @@
 import React from "react";
-import cir from "../../assets/Circle.png";
+// import cir from "../../assets/Circle.png";
+import client1 from "../../assets/client1.png";
+import client2 from "../../assets/client2.png";
+import client3 from "../../assets/client3.png";
 import "./Clients.css";
 
 const Clients = () => {
@@ -10,21 +13,21 @@ const Clients = () => {
           Our Clients
         </h1>
       </div>
-      <div className="clients-grid">
-        <div className="client client1 flex items-center w-full overflow-hidden justify-center bg-contain ">
+      <div className="clients-grid bg-[var(--color-sec)]">
+        {/* <div className="client client1 flex items-center w-full overflow-hidden justify-center bg-contain ">
           <img src={cir} alt="" />
         </div>
         <div className="client client2">
           <img src={cir} alt="" />
+        </div> */}
+        <div className="client client1">
+          <img src={client1} alt="" />
+        </div>
+        <div className="client client2">
+          <img src={client2} alt="" />
         </div>
         <div className="client client3">
-          <img src={cir} alt="" />
-        </div>
-        <div className="client client4">
-          <img src={cir} alt="" />
-        </div>
-        <div className="client client5">
-          <img src={cir} alt="" />
+          <img src={client3} alt="" />
         </div>
       </div>
     </div>

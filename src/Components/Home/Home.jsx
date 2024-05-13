@@ -21,7 +21,15 @@ const Home = () => {
           <h1 className="text-4xl lg:text-5xl w-[100%] text-[#afafaf]">
             {/* Style will be inherited from the parent element */}
             <Typewriter
-              words={["Production", "Marketing", "Development", "Design"]}
+              words={[
+                "Web Development",
+                "Design & Branding",
+                "Social Media Marketing",
+                "Content Creation",
+                "Media Buying",
+                "Media Design",
+                "Media Production",
+              ]}
               //   loop={true}
               cursor
               loop={true}

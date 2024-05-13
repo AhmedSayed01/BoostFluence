@@ -9,7 +9,6 @@ function Navbar() {
   const handleClick = () => {
     setIsActive((current) => !current);
   };
-  const [deskT, setDeskT] = useState(true);
   return (
     <div className="navvbar">
       <div className="leftSide">
