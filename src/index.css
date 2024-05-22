@@ -17,8 +17,10 @@
   /* font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif; */
   font-family: "IBM Plex Sans", sans-serif;
 }
-body {
+html {
   scroll-behavior: smooth;
+}
+body {
   overflow-x: hidden;
   background-color: var(--color-sec);
   /* background-image: url("./assets/dots.png"); */

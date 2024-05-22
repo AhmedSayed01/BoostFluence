@@ -7,7 +7,7 @@ import vector4 from "../../assets/Vector4.png";
 
 const Services2 = () => {
   return (
-    <div className="mb-[162.6px]">
+    <div id="Services" className="mb-[162.6px]">
       <h1 className=" text-3xl sm:text-4xl md:text-5xl text-center mb-[73.3px] text-[var(--color-nav)] font-semibold">
         SERVICES
       </h1>

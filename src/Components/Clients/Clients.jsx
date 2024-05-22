@@ -25,7 +25,7 @@ const Clients = () => {
     }
   });
   return (
-    <div className="Clients">
+    <div id="Clients" className="Clients">
       <div className="ClientsHeader text-center mt-32 mb-12">
         <h1 className="text-4xl sm:text-5xl md:text-6xl text-center mb-20 text-[var(--color-nav)] font-semibold">
           Our Clients
