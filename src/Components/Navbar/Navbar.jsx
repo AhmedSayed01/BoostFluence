@@ -70,7 +70,7 @@ function Navbar() {
         <a
           className="navv"
           onClick={() => setIsActive(!isActive)}
-          href="#clients"
+          href="#Clients"
         >
           Clients
         </a>
