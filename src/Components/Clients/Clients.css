@@ -31,6 +31,7 @@
 }
 .client img {
   mix-blend-mode: luminosity;
+  transform: translate3d(0, 0, 0);
   width: 80%;
   height: 80%;
   object-fit: contain;
