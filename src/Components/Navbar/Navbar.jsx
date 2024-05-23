@@ -1,20 +1,20 @@
-// import mainlogo from "../assets/marioblock.png";
+import React, { useState, useEffect } from "react";
 import Logo1 from "../../assets/Logo1.png";
-import { Link } from "react-router-dom";
-import { useState } from "react";
 import "./Navbar.css";
 import menu from "../../assets/menu.png";
+
 function Navbar() {
   const [isActive, setIsActive] = useState(false);
+
   const handleClick = () => {
     setIsActive((current) => !current);
   };
+
   return (
     <div className="navvbar">
       <div className="leftSide">
-        <img className="sm:ml-10" src={Logo1} />
+        <img className="sm:ml-10" src={Logo1} alt="Logo" />
       </div>
-      {/*  */}
       <div className="centerSide flex lg:hidden items-center justify-evenly">
         <ul className="social-ul">
           <li className="social-logo">
@@ -34,8 +34,6 @@ function Navbar() {
           </li>
         </ul>
       </div>
-      {/*  */}
-      {/* <div className={isActive ? "rightSide" : "rightSideNotActive"}> */}
       <div
         className={
           isActive ? "rightSide rightSideOn" : "rightSide rightSideOff"
@@ -62,6 +60,15 @@ function Navbar() {
         </div>
         <a
           className="navv"
+          onClick={() => {
+            setIsActive(!isActive);
+          }}
+          href="#About"
+        >
+          About
+        </a>
+        <a
+          className="navv"
           onClick={() => setIsActive(!isActive)}
           href="#Services"
         >
@@ -76,7 +83,7 @@ function Navbar() {
         </a>
       </div>
       <div className={isActive ? "ham1" : "ham"}>
-        <img src={menu} onClick={handleClick} alt="" />
+        <img src={menu} onClick={handleClick} alt="Menu" />
       </div>
     </div>
   );

@@ -3,7 +3,7 @@ import React from "react";
 const MissionAndVision = () => {
   return (
     <div>
-      <div className="MV mb-[106.6px] ">
+      <div className="MV ">
         <div className="MVContent flex flex-wrap justify-center lg:flex-nowrap ">
           <div className="MVContentLeft w-full p-10">
             <p className="text-5xl text-[var(--color-nav)] text-center font-semibold mb-[53px]">

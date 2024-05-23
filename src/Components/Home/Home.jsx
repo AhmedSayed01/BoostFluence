@@ -6,7 +6,7 @@ import { Typewriter } from "react-simple-typewriter";
 
 const Home = () => {
   return (
-    <div className="relative min-h-screen flex justify-center md:block">
+    <div className="relative flex justify-center md:block">
       <div className="flex flex-col-reverse md:flex-row  justify-around items-center">
         <div className="flex flex-col justify-center text-center sm:text-start ">
           <h1 className="text-4xl lg:text-5xl text-white">Welcome to</h1>

@@ -3,11 +3,7 @@ import React from "react";
 const Footer = () => {
   return (
     <div className="Footer">
-      <hr
-        className="mt-3"
-        style={{ border: "3px solid var(--color-nav)", height: "1px" }}
-      ></hr>
-      <div className="mb-10 mt-10 h-52 w-[80%] m-auto flex flex-col lg:flex-row gap-14 lg:gap-5">
+      <div className="mb-10 mt-32 h-52 w-[80%] m-auto flex flex-col lg:flex-row gap-14 lg:gap-5">
         <div className="Footer-Left lg:pr-32 text-center lg:text-start">
           <h1 className="text-[var(--color-nav)] text-5xl lg:text-3xl font-semibold">
             Get In Touch

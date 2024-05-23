@@ -20,6 +20,7 @@ function App() {
       <div>
         <Home />
       </div>
+      <div id="About" className="h-52" />
       <div>
         <Us />
       </div>
@@ -29,6 +30,7 @@ function App() {
       <div>
         <MissionAndVision />
       </div>
+      <div id="Clients" className="h-10" />
       <div>
         <Clients />
       </div>
