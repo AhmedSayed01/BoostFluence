@@ -18,12 +18,12 @@ function Navbar() {
       <div className="centerSide flex lg:hidden items-center justify-evenly">
         <ul className="social-ul">
           <li className="social-logo">
-            <a href="#">
+            <a href="https://www.instagram.com/boostfluenceg/">
               <i className="fa-brands fa-instagram icon"></i>
             </a>
           </li>
           <li className="social-logo">
-            <a href="#">
+            <a href="https://www.facebook.com/BoostFluence/">
               <i className="fa-brands fa-facebook icon"></i>
             </a>
           </li>
@@ -44,12 +44,12 @@ function Navbar() {
         <div className="centerSide hidden lg:flex mr-10 items-center justify-evenly">
           <ul className="social-ul">
             <li className="social-logo">
-              <a href="#">
+              <a href="https://www.instagram.com/boostfluenceg/">
                 <i className="fa-brands fa-instagram icon"></i>
               </a>
             </li>
             <li className="social-logo">
-              <a href="#">
+              <a href="https://www.facebook.com/BoostFluence/">
                 <i className="fa-brands fa-facebook icon"></i>
               </a>
             </li>

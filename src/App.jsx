@@ -7,6 +7,7 @@ import Clients from "./Components/Clients/Clients";
 import Us from "./Components/Us/Us";
 import MissionAndVision from "./Components/MissionAndVision/MissionAndVision";
 import Services2 from "./Components/Services2/Services2";
+import Footer from "./Components/Footer/Footer";
 // import Dots from "./assets/dots.png";
 
 function App() {
@@ -30,6 +31,9 @@ function App() {
       </div>
       <div>
         <Clients />
+      </div>
+      <div>
+        <Footer />
       </div>
     </div>
   );
