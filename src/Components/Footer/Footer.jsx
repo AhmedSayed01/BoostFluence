@@ -18,6 +18,7 @@ const Footer = () => {
             <li className="social-logo">
               <a
                 href="https://www.facebook.com/BoostFluence/"
+                target="_blank"
                 className=" flex justify-center h-full items-center"
               >
                 <i className="fa-brands fa-facebook icon"></i>
@@ -26,6 +27,7 @@ const Footer = () => {
             <li className="social-logo">
               <a
                 href="https://www.instagram.com/boostfluenceg/"
+                target="_blank"
                 className=" flex justify-center h-full items-center"
               >
                 <i className="fa-brands fa-instagram icon"></i>
@@ -40,7 +42,7 @@ const Footer = () => {
               className="bg-[#2c2c2c] rounded-ss-2xl rounded-ee-2xl"
               style={{ boxShadow: "8px 8px 0px var(--color-nav)" }}
             >
-              <a href="">
+              <a href="" target="_blank">
                 <section className="w-40 h-40 flex flex-col justify-center items-center">
                   <i className="fa-brands fa-whatsapp icon text-[var(--color-nav)] text-[2.8rem]"></i>
                 </section>

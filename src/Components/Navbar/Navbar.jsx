@@ -18,17 +18,17 @@ function Navbar() {
       <div className="centerSide flex lg:hidden items-center justify-evenly">
         <ul className="social-ul">
           <li className="social-logo">
-            <a href="https://www.instagram.com/boostfluenceg/">
+            <a href="https://www.instagram.com/boostfluenceg/" target="_blank">
               <i className="fa-brands fa-instagram icon"></i>
             </a>
           </li>
           <li className="social-logo">
-            <a href="https://www.facebook.com/BoostFluence/">
+            <a href="https://www.facebook.com/BoostFluence/" target="_blank">
               <i className="fa-brands fa-facebook icon"></i>
             </a>
           </li>
           <li className="social-logo">
-            <a href="#">
+            <a href="#" target="_blank">
               <i className="fa-brands fa-whatsapp icon"></i>
             </a>
           </li>
@@ -42,16 +42,19 @@ function Navbar() {
         <div className="centerSide hidden lg:flex mr-10 items-center justify-evenly">
           <ul className="social-ul">
             <li className="social-logo">
-              <a href="https://www.instagram.com/boostfluenceg/">
+              <a
+                href="https://www.instagram.com/boostfluenceg/"
+                target="_blank"
+              >
                 <i className="fa-brands fa-instagram icon"></i>
               </a>
             </li>
             <li className="social-logo">
-              <a href="https://www.facebook.com/BoostFluence/">
+              <a href="https://www.facebook.com/BoostFluence/" target="_blank">
                 <i className="fa-brands fa-facebook icon"></i>
               </a>
             </li>
-            <li className="social-logo">
+            <li className="social-logo" target="_blank">
               <a href="#">
                 <i className="fa-brands fa-whatsapp icon"></i>
               </a>
