@@ -11,24 +11,24 @@ import client4mob from "../../assets/client4phoneBG.png";
 import "./Clients.css";
 
 const Clients = () => {
-  const [img1, setimg1] = useState(client1);
-  const [img2, setimg2] = useState(client2);
-  const [img3, setimg3] = useState(client3);
-  const [img4, setimg4] = useState(client4);
+  // const [img1, setimg1] = useState(client1);
+  // const [img2, setimg2] = useState(client2);
+  // const [img3, setimg3] = useState(client3);
+  // const [img4, setimg4] = useState(client4);
 
-  window.addEventListener("resize", () => {
-    if (window.innerWidth < 768) {
-      setimg1(client1mob);
-      setimg2(client2mob);
-      setimg3(client3mob);
-      setimg4(client4mob);
-    } else {
-      setimg1(client1);
-      setimg2(client2);
-      setimg3(client3);
-      setimg4(client4);
-    }
-  });
+  // window.addEventListener("resize", () => {
+  //   if (window.innerWidth < 768) {
+  //     setimg1(client1mob);
+  //     setimg2(client2mob);
+  //     setimg3(client3mob);
+  //     setimg4(client4mob);
+  //   } else {
+  //     setimg1(client1);
+  //     setimg2(client2);
+  //     setimg3(client3);
+  //     setimg4(client4);
+  //   }
+  // });
   return (
     <div className="Clients">
       <div className="ClientsHeader text-center mt-32 mb-12">
@@ -36,18 +36,18 @@ const Clients = () => {
           Our Clients
         </h1>
       </div>
-      <div className="clients-grid md:grid md:grid-cols-4 bg-[var(--color-sec)]">
+      <div className="clients-grid md:grid md:grid-cols-4">
         <div className="client client1">
-          <img src={img1} alt="" />
+          <img src={client1mob} alt="" />
         </div>
         <div className="client client2">
-          <img src={img2} alt="" />
+          <img src={client2mob} alt="" />
         </div>
         <div className="client client3">
-          <img src={img3} alt="" />
+          <img src={client3mob} alt="" />
         </div>
         <div className="client client4">
-          <img src={img4} alt="" />
+          <img src={client4mob} alt="" />
         </div>
       </div>
     </div>

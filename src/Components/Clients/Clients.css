@@ -25,7 +25,7 @@
   justify-content: center;
   align-items: center;
   height: 250px;
-  background-color: var(--color-nav);
+  /* background-color: var(--color-nav); */
 }
 .client img {
   mix-blend-mode: luminosity;

@@ -28,7 +28,7 @@ function Navbar() {
             </a>
           </li>
           <li className="social-logo">
-            <a href="#" target="_blank">
+            <a href="https://wa.me/+201033981946" target="_blank">
               <i className="fa-brands fa-whatsapp icon"></i>
             </a>
           </li>
@@ -55,7 +55,7 @@ function Navbar() {
               </a>
             </li>
             <li className="social-logo" target="_blank">
-              <a href="#">
+              <a href="https://wa.me/+201033981946">
                 <i className="fa-brands fa-whatsapp icon"></i>
               </a>
             </li>
