@@ -4,7 +4,7 @@ import "./Footer.css";
 const Footer = () => {
   return (
     <div className="Footer">
-      <div className="mb-10 mt-32 h-52 w-[80%] m-auto flex flex-col lg:flex-row gap-14 lg:gap-5">
+      <div className="mb-10 mt-32 w-[80%] m-auto flex flex-col lg:flex-row gap-14 lg:gap-5">
         <div className="Footer-Left lg:pr-32 text-center lg:text-start">
           <h1 className="text-[var(--color-nav)] text-5xl lg:text-3xl font-semibold">
             Get In Touch
@@ -37,8 +37,8 @@ const Footer = () => {
           </ul>
         </div>
         {/* ///////////////////////////////////////////////////////////// */}
-        <div className="Footer-Right">
-          <ul className="flex flex-row m-auto w-fit gap-10">
+        <div className="Footer-Right mb-5 sm:mb-0">
+          <ul className="flex flex-col sm:flex-row m-auto w-fit gap-10">
             <li
               className="bg-[#2c2c2c] rounded-ss-2xl rounded-ee-2xl"
               style={{ boxShadow: "8px 8px 0px var(--color-nav)" }}
