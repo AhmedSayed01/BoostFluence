@@ -10,10 +10,10 @@ const Footer = () => {
             Get In Touch
           </h1>
           <p className="text-white text-lg mt-5">
-            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Obcaecati
-            eveniet, cupiditate, voluptates adipisci delectus aliquam voluptas
-            iusto quis beatae ab ipsam fugit consectetur. Neque quod earum
-            veniam et assumenda ad.
+            Have a project in mind? Tell us what you are building, what it needs
+            to do and when you need it, and we will come back with a clear scope
+            and a quote. Reach us on WhatsApp or by email and we will take it
+            from there.
           </p>
           <ul className="flex w-fit mx-auto lg:mx-0 mt-5">
             <li className="Footer-social-logo">
